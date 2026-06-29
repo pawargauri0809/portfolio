@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Discount Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f2f2f2;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkblue;
+        }
+
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Discount Calculator</h2>
+
+    <input type="number" id="price">
+    <input type="number" id="discount" >
+
+    <button onclick="calculateDiscount()">Calculate</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script>
+function calculateDiscount() {
+    let price = parseFloat(document.getElementById("price").value);
+    let discount = parseFloat(document.getElementById("discount").value);
+
+    if (isNaN(price) || isNaN(discount)) {
+        document.getElementById("result").innerText = "Please enter valid numbers";
+        return;
+    }
+
+    let discountAmount = (price * discount) / 100;
+    let finalPrice = price - discountAmount;
+
+    document.getElementById("result").innerHTML =
+        "Discount: ₹" + discountAmount.toFixed(2) +
+        "<br>Final Price: ₹" + finalPrice.toFixed(2);
+}
+</script>
+
+</body>
+</html>

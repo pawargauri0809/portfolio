@@ -1,0 +1,138 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background:blueviolet;
+    }
+
+    .calculator{
+        background: black;
+        padding: 25px;
+        border-radius: 20px;
+        box-shadow:  30px white; 
+    }
+
+    #display{
+        width: 320px;
+        height: 60px;
+        background: white;
+        border: none;
+        margin-bottom: 20px;
+        font-size: 25px;
+        text-align: right;
+        padding-right: 10px;
+        box-sizing: border-box;
+    }
+
+    table{
+        border-spacing: 10px;
+    }
+
+    button{
+        width: 70px;
+        height: 60px;
+        font-size: 20px;
+        border: none;
+        border-radius: 5px;
+        background: white;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background: #ddd;
+    }
+
+    .operator{
+        background: red;
+        color: white;
+    }
+
+    .equal{
+        width: 320px;
+        background: orangered;
+        color: white;
+        font-size: 30px;
+    }
+
+    .equal:hover{
+        background: rgb(255, 244, 231);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="calculator">
+
+    <input type="text" id="display" readonly>   
+
+    <table>
+        <tr>
+            <td><button onclick="appendValue('7')">7</button></td>
+            <td><button onclick="appendValue('8')">8</button></td>
+            <td><button onclick="appendValue('9')">9</button></td>
+            <td><button class="operator" onclick="appendValue('/')">/</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="appendValue('4')">4</button></td>
+            <td><button onclick="appendValue('5')">5</button></td>
+            <td><button onclick="appendValue('6')">6</button></td>
+            <td><button class="operator" onclick="appendValue('*')">*</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="appendValue('1')">1</button></td>
+            <td><button onclick="appendValue('2')">2</button></td>
+            <td><button onclick="appendValue('3')">3</button></td>
+            <td><button class="operator" onclick="appendValue('-')">-</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="appendValue('.')">.</button></td>
+            <td><button onclick="appendValue('0')">0</button></td>
+            <td><button class="operator" onclick="appendValue('+')">+</button></td>
+            <td><button class="operator" onclick="clearDisplay()">C</button></td>
+        </tr>
+
+        <tr>
+            <td colspan="4">
+                <button class="equal" onclick="calculate()">=</button>
+            </td>
+        </tr>
+    </table>
+
+</div>
+
+<script>
+    function appendValue(value) {
+        document.getElementById("display").value += value;
+    }
+
+    function clearDisplay() {
+        document.getElementById("display").value = "";
+    }
+
+    function calculate() {
+        let display = document.getElementById("display");
+
+        try {
+            display.value = eval(display.value);
+        } catch (error) {
+            display.value = "Error";
+        }
+    }
+</script>
+
+</body>
+</html>

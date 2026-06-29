@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <title>Gauri Pawar | Portfolio</title>
+
+  <!-- FAVICON (browser tab icon) -->
+  <link rel="icon" type="image/png" href="Images/gp-logo.png">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Font Awesome (for WhatsApp) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    /* FULL FRAME LOOK */
+    .container {
+      border: 5px solid #38bdf8;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      margin-top: 20px;
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+
+    /* CARD EFFECT */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: white;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    /* HERO IMAGE */
+    .hero-img,
+    .about-img {
+      border-radius: 50%;
+      border: 4px solid #38bdf8;
+      box-shadow: 0 0 20px #38bdf8;
+    }
+
+    /* BUTTON GLOW */
+    .btn-primary {
+      box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+    }
+
+    /* SECTION ANIMATION */
+    .section-animate {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.8s ease;
+    }
+
+    .section-animate.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* NAV ACTIVE */
+    .nav-link.active {
+      color: #38bdf8 !important;
+      font-weight: bold;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 2000px;
+      /* demo scroll */
+      padding: 20px;
+    }
+
+    /* Back to Top Button */
+    #backToTop {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 55px;
+      height: 55px;
+      background: #000;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: 0.3s;
+    }
+
+
+    .whatsapp-left {
+      position: fixed;
+      left: 15px;
+      bottom: 20px;
+      width: 55px;
+      height: 55px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      z-index: 9999;
+      transition: 0.3s;
+    }
+
+    .whatsapp-left:hover {
+      transform: scale(1.1);
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Footer Styling */
+    .footer {
+      background-color: #111;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .footer h2 {
+      margin-bottom: 10px;
+      color: #25D366;
+    }
+
+    .footer p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .footer .social {
+      margin-top: 15px;
+    }
+
+    .footer .social a {
+      color: white;
+      margin: 0 10px;
+      font-size: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .footer .social a:hover {
+      color: #25D366;
+    }
+
+    .copyright {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #777;
+      border-top: 1px solid #333;
+      padding-top: 10px;
+    }
+
+    /* ===== SCROLL BUTTONS ===== */
+
+    #topBtn,
+    #bottomBtn {
+      position: fixed;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      border: none;
+      border-radius: 50%;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+      display: none;
+      z-index: 9999;
+      transition: 0.3s;
+    }
+
+    /* Top button */
+    #topBtn {
+      bottom: 90px;
+      background: #0ea5e9;
+    }
+
+    /* Bottom button */
+    #bottomBtn {
+      bottom: 20px;
+      background: #111;
+    }
+
+    #topBtn:hover,
+    #bottomBtn:hover {
+      transform: scale(1.1);
+    }
+
+    #typing::after {
+      content: "|";
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    section {
+      scroll-margin-top: 80px;
+    }
+
+    .hero-img {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    :root {
+      --bg: linear-gradient(135deg, #0f172a, #1e293b);
+      --text: white;
+      --card: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    .light-mode {
+      --bg: #f5f7fb;
+      --text: #111;
+      --card: white;
+      --border: #ddd;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    #loader {
+      position: fixed;
+      inset: 0;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      transition: opacity 0.5s ease;
+    }
+
+    .loader-circle {
+      width: 60px;
+      height: 60px;
+      border: 4px solid rgba(255, 255, 255, 0.2);
+      border-top: 4px solid #38bdf8;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+
+
+    .spinner {
+      width: 60px;
+      height: 60px;
+      border: 6px solid #ccc;
+      border-top: 6px solid #38bdf8;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+      background: radial-gradient(circle at top, #38bdf8 0%, transparent 60%);
+    }
+
+    .particle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.4;
+      animation: floatUp 10s linear infinite;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(-10vh);
+        opacity: 1;
+      }
+    }
+
+    .navbar {
+      backdrop-filter: blur(20px);
+      background: rgba(15, 23, 42, 0.6);
+      transition: all 0.3s ease;
+    }
+
+    body.light-mode .navbar {
+      background: rgba(255, 255, 255, 0.6);
+    }
+
+    .card,
+    .card3d {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before,
+    .card3d::before {
+      content: "";
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.4), transparent);
+      top: var(--y);
+      left: var(--x);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: 0.2s;
+    }
+
+    .card:hover::before,
+    .card3d:hover::before {
+      opacity: 1;
+    }
+
+    #progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      background: #38bdf8;
+      z-index: 99999;
+    }
+
+
+
+
+
+    .hero-img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #38bdf8;
+      box-shadow: 0 0 40px rgba(56, 189, 248, 0.5);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== 3D HOVER TILT SYSTEM ===== */
+    #skills .card,
+    #projects .card,
+    #technical-expertise .card,
+    #achievement .card,
+    #experience .card {
+      position: relative;
+      overflow: visible;
+      /* Allows shadows to expand smoothly */
+      transform-style: preserve-3d;
+      perspective: 1000px;
+      transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+      will-change: transform;
+    }
+
+    /* Push text elements slightly forward out of the flat card surface */
+    .card h4,
+    .card h5,
+    .card i,
+    .card .badge {
+      transform: translateZ(30px);
+    }
+
+    .card p,
+    .card ul {
+      transform: translateZ(15px);
+    }
+
+    /* ===== ADVANCED ENTRANCE ANIMATION SETUP ===== */
+    .animate-item {
+      opacity: 0;
+      transition: all 0.6s ease-out;
+    }
+
+    /* Scroll Trigger States tied into Animate.css configurations */
+    .reveal.active .fade-down {
+      animation: fadeInDown 0.8s forwards;
+    }
+
+    .reveal.active .slide-left {
+      animation: fadeInLeft 0.8s forwards;
+    }
+
+    .reveal.active .slide-right {
+      animation: fadeInRight 0.8s forwards;
+    }
+
+    .reveal.active .zoom-in {
+      animation: zoomIn 0.6s forwards;
+    }
+
+    /* Visual layout adjustments for list items */
+    .custom-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      /* Adds padding so the sticky navbar doesn't cover up your section headings */
+      scroll-padding-top: 70px;
+    }
+
+    .skills {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .skills h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .skill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill-card {
+      border: 1px solid #e5e5e5;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: #111;
+      background: #fff;
+      transition: all 0.2s ease;
+    }
+
+    .skill-card:hover {
+      background: #111;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .dark .skill-card {
+      background: #111;
+      border: 1px solid #2a2a2a;
+      color: #f5f5f5;
+    }
+
+    .dark .skill-card:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    body {
+      padding-top: 70px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section {
+      scroll-margin-top: 70px;
+    }
+
+    .hero-section {
+      min-height: 100vh;
+      padding-top: 120px;
+      /* Navbar खाली जागा */
+      display: flex;
+      align-items: center;
+    }
+
+    body {
+      padding-top: 80px;
+    }
+
+    #home {
+      scroll-margin-top: 90px;
+    }
+
+    .project-card {
+      transition: 0.3s ease;
+      border: 1px solid transparent;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      border: 1px solid #0dcaf0;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+
+  <div id="progress"></div>
+  <div id="particles"></div>
+  <div id="loader">
+    <div class="loader-circle"></div>
+  </div>
+
+  <!-- Scroll To Top -->
+  <button id="topBtn" title="Scroll to Top">↑</button>
+
+  <!-- Scroll To Bottom -->
+  <button id="bottomBtn" title="Scroll to Bottom">↓</button>
+  <!-- WhatsApp Icon (Left Side) -->
+  <a href="https://wa.me/7498220467" class="whatsapp-left" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <div class="collapse navbar-collapse" id="mainNavbar">
+
+
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand" href="#home">My Portfolio</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#technical">Technical Expertise</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#achievement">Achievements</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#experience">Experience</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#resume">Resume</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero section-->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- IMAGE -->
+        <div class="col-lg-6 text-center mt-5 mt-lg-0">
+          <div class="hero-img-wrapper">
+            <img src="Images/d.webp" class="hero-img img-fluid" alt="profile">
+          </div>
+        </div>
+        <!-- TEXT -->
+        <div class="col-lg-6 text-center text-lg-start">
+          <span class="badge bg-info text-dark px-3 py-2 mb-3">
+            👨‍💻 Student Developer
+          </span>
+
+          <h1 class="display-4 fw-bold mb-3">
+            Hi, I'm <span class="text-info">Gauri Pawar</span>
+          </h1>
+
+          <h4 class="text-light mb-3" id="typing"></h4>
+
+          <p class="text-white-50 mb-4">
+            I build modern, responsive and high-performance websites using
+            HTML, CSS, JavaScript & Bootstrap with clean UI design.
+          </p>
+
+          <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+            <a href="#projects" class="btn btn-info px-4 py-2">
+              View Work
+            </a>
+            <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+              <a href="#contact" class="btn btn-outline-light px-4 py-2">
+                Contact Me
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- About section-->
+  <section id="about" class="reveal py-5 bg-dark text-white container mt-3">
+    <div class="container border-0 m-0 p-0 bg-transparent" style="backdrop-filter:none;">
+      <div class="text-center mb-5">
+        <span class="badge bg-info text-dark px-3 py-2 mb-3"></span>
+        <h2 class="fw-bold">About Me</h2>
+        <p class="text-white-50">Get to know me better</p>
+      </div>
+
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <h3 class="fw-bold mb-3">Who I Am</h3>
+          <p class="text-white-50">
+            I am an Electronics & Telecommunication Engg. student passionate about web development.
+            I enjoy building modern, responsive, and user-friendly websites.
+          </p>
+          <p class="text-white-50">
+            My goal is to become a full-stack developer and work on real-world projects
+            that solve problems and create impact.
+          </p>
+
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">HTML</span>
+            <span class="badge bg-primary me-1">CSS</span>
+            <span class="badge bg-primary me-1">JavaScript</span>
+            <span class="badge bg-primary me-1">Bootstrap</span>
+            <span class="badge bg-primary me-1">Git</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 text-center">
+          <img src="Images/images (2).jpg" class="about-img img-fluid rounded-circle shadow-lg" alt="About Image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- skill section-->
+  <section id="skills" class="reveal py-5 bg-dark text-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">My Skills</h2>
+        <p class="text-white-50">Technologies I work with</p>
+      </div>
+
+      <div class="row g-4 text-center">
+        <div class="col-md-3">
+          <div class="card p-4 h-100 bg-secondary text-white border-0 animate__animated animate__fadeInUp">
+            <i class="bi bi-code-slash display-6 text-danger"></i>
+            <h5 class="mt-3">HTML</h5>
+            <div class="progress mt-3" style="height: 20px;">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger fw-bold" role="progressbar"
+                style="width: 0%; transition: width 1.5s ease-in-out;" data-value="90" aria-valuenow="90"
+                aria-valuemin="0" aria-valuemax="100">0%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card p-4 h-100 bg-secondary text-white border-0 animate__animated animate__fadeInUp">
+            <i class="bi bi-brush display-6 text-primary"></i>
+            <h5 class="mt-3">CSS</h5>
+            <div class="progress mt-3" style="height: 20px;">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary fw-bold" role="progressbar"
+                style="width: 0%; transition: width 1.5s ease-in-out;" data-value="85" aria-valuenow="85"
+                aria-valuemin="0" aria-valuemax="100">0%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card p-4 h-100 bg-secondary text-white border-0 animate__animated animate__fadeInUp">
+            <i class="bi bi-lightning-charge-fill display-6 text-warning"></i>
+            <h5 class="mt-3">JavaScript</h5>
+            <div class="progress mt-3" style="height: 20px;">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning text-dark fw-bold"
+                role="progressbar" style="width: 0%; transition: width 1.5s ease-in-out;" data-value="75"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">0%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card p-4 h-100 bg-secondary text-white border-0 animate__animated animate__fadeInUp">
+            <i class="bi bi-bootstrap-fill display-6 text-info"></i>
+            <h5 class="mt-3">Bootstrap</h5>
+            <div class="progress mt-3" style="height: 20px;">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-info text-dark fw-bold"
+                role="progressbar" style="width: 0%; transition: width 1.5s ease-in-out;" data-value="80"
+                aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">0%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="py-5 bg-dark text-white">
+
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Software Projects</h2>
+        <p class="text-white-50">HTML CSS JS Bootstrap based projects</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card project-card bg-dark text-white shadow p-3 h-100">
+
+            <h5>Calculator</h5>
+            <img src="Images/calculator.png" class="img-fluid rounded mb-3">
+
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#calcModal">
+              View Project
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card project-card bg-dark text-white shadow p-3 h-100">
+
+            <h5>Discount Calculator</h5>
+            <img src="Images/discount calculator.png" class="img-fluid rounded mb-3">
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#calculatorModal">
+              View Project
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card project-card bg-dark text-white shadow p-3 h-100">
+
+            <h5>Interest Calculator</h5>
+            <img src="Images/int cal.png" class="img-fluid rounded mb-3">
+
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#calculatorModal">
+              View Project
+            </button>
+
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card project-card bg-dark text-white shadow p-3 h-100">
+
+            <h5>Student Registration</h5>
+            <img src="Images/regi.png" class="img-fluid rounded mb-3">
+
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#calculatorModal">
+              View Project
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <div class="modal fade" id="calcModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+
+        <div class="modal-header">
+          <h5>Calculator Project</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img src="Images/calculator.png" class="img-fluid mb-3">
+          <p>Simple Calculator using HTML, CSS, JS</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="discountModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+
+        <div class="modal-header">
+          <h5>Discount Calculator</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img src="Images/discount calculator.png" class="img-fluid mb-3">
+          <p>Discount calculation project</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="interestModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+
+        <div class="modal-header">
+          <h5>Interest Calculator</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img src="Images/int cal.png" class="img-fluid mb-3">
+          <p>Interest calculator project</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="regModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+
+        <div class="modal-header">
+          <h5>Student Registration</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img src="Images/regi.png" class="img-fluid mb-3">
+          <p>Student registration form project</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- technical section-->
+
+  <section id="technical" class="py-5 bg-dark">
+    <div class="container">
+        <h2 class="text-center mb-4">Technical Expertise</h2>
+
+    <div class="container border-0 m-0 p-0 bg-transparent" style="backdrop-filter:none;">
+      <span class="badge bg-info text-dark px-3 py-2 mb-3"></span>
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Technical Expertise</h2>
+        <p class="text-white-50">Skills in Software Development and Hardware Systems</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card p-4 shadow-sm h-100">
+            <h4 class="fw-bold mb-3">💻 Software Skills</h4>
+            <ul class="list-unstyled text-white-50">
+              <li>✔ HTML, CSS, JavaScript</li>
+              <li>✔ Bootstrap Responsive Design</li>
+              <li>✔ Python Programming Basics</li>
+              <li>✔ Git & GitHub Version Control</li>
+              <li>✔ Web Application Development</li>
+            </ul>
+            <div class="mt-auto">
+              <span class="badge bg-primary me-1">Frontend</span>
+              <span class="badge bg-success">Programming</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card p-4 shadow-sm h-100">
+            <h4 class="fw-bold mb-3">🔌 Hardware Skills</h4>
+            <ul class="list-unstyled text-white-50">
+              <li>✔ Frontend Development (HTML, CSS, JavaScript, Bootstrap)</li>
+              <li>✔ Responsive Web Design</li>
+              <li>✔ Version Control (Git & GitHub)</li>
+              <li>✔ Web Application Development Fundamentals</li>
+            </ul>
+            <div class="mt-auto">
+              <span class="badge bg-info me-1">IoT</span>
+              <span class="badge bg-warning text-dark">Embedded</span>
+            </div>
+          </div>
+
+            <div class="col-md-6">
+          <div class="card p-4 shadow-sm h-100">
+        <div class="card p-4 text-center">
+          <h4>HTML5</h4>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h4>CSS3</h4>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h4>JavaScript</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- achievements section-->
+  <section id="achievement" class="py-5 bg-dark text-white container mb-4 box-shadow">
+    <div class="container border-0 m-0 p-0 bg-transparent" style="backdrop-filter:none;">
+      <span class="badge bg-info text-dark px-3 py-2 mb-3"></span>
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Achievements</h2>
+        <p class="text-white-50">My academic and technical accomplishments</p>
+      </div>
+
+
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">🔌 Hardware Projects</h5>
+            <p class="text-white-50">
+              Successfully completed IoT and Arduino-based projects like smart irrigation system.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-success">IoT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">🔌 IoT Project Completion</h5>
+            <p class="text-white-50">
+              Successfully built Smart Home Automation and Smart Irrigation System using Arduino.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-success">IoT</span>
+              <span class="badge bg-info">Hardware</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">📚 Academic Excellence</h5>
+            <p class="text-white-50">
+              Consistently performed well in engineering core subjects and maintained strong academic records.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-warning text-dark">Academics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">🤝 Team Collaboration</h5>
+            <p class="text-white-50">
+              Worked in team configurations during hackathons, sharpening leadership abilities.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-danger">Teamwork</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">💡 Innovation Ideas</h5>
+            <p class="text-white-50">
+              Developed creative frameworks combining telemetry with accessible frontend apps.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-info">Innovation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEW SOFTWARE ACHIEVEMENT CARD -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm h-100 bg-secondary bg-opacity-25 text-white border-0">
+            <h5 class="fw-bold">💻 Software Achievement</h5>
+            <p class="text-white-50">
+              Successfully developed responsive web applications and mini projects using HTML, CSS, JavaScript, and
+              Bootstrap.
+            </p>
+            <div class="mt-auto">
+              <span class="badge bg-primary">Frontend</span>
+              <span class="badge bg-success">Development</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- experience section-->
+  <section id="experience" class="py-5 bg-dark text-white container mb-4 box-shadow">
+    <div class="container border-0 m-0 p-0 bg-transparent" style="backdrop-filter:none;">
+      <span class="badge bg-info text-dark px-3 py-2 mb-3"></span>
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Experience</h2>
+        <p class="text-white-50">My practical learning and project experience</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card p-4 shadow-sm h-100">
+            <h5 class="fw-bold">💻 Web Development Projects</h5>
+            <p class="text-white-50">
+              Developed multiple responsive web builds using HTML, CSS, JavaScript, and Bootstrap frameworks. Focused
+              primarily on responsive layouts.
+            </p>
+            <div class="mt-auto"><span class="badge bg-primary">Frontend</span> <span
+                class="badge bg-success">Bootstrap</span></div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card p-4 shadow-sm h-100">
+
+            <h5 class="fw-bold">💻 Software Technical Skills</h5>
+
+            <p class="text-white-50">
+              Developed strong understanding of software development fundamentals including responsive design, basic
+              programming logic, and version control systems.
+            </p>
+
+            <div class="mt-auto">
+              <span class="badge bg-primary">HTML/CSS</span>
+              <span class="badge bg-success">JavaScript</span>
+              <span class="badge bg-dark">Git</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- resume section-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <section id="resume" class="py-5 bg-dark text-white text-center container mb-4 box-shadow">
+    <div class="container border-0 m-0 p-0 bg-transparent" style="backdrop-filter:none;">
+      <span class="badge bg-info text-dark px-3 py-2 mb-3"></span>
+      <h2 class="fw-bold mb-3">Resume</h2>
+      <p class="text-white-50 mb-4">
+        Download or view my latest resume to know more about my technical background.
+      </p>
+      <div>
+        <a href="pdf/resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+          📄 View Full Resume
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!--  section-->
+
+  <section id="contact" class="py-5 bg-dark text-white">
+
+    <div class="container">
+
+      <!-- HEADER -->
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Contact Me</h2>
+        <p class="text-white-50">Feel free to reach out for projects or opportunities</p>
+      </div>
+
+      <!-- GRID ROW -->
+      <div class="row g-4">
+
+        <!-- LEFT INFO -->
+        <div class="col-12 col-lg-6">
+          <div class="card h-100 p-4">
+
+            <h5 class="fw-bold mb-3">Get in Touch</h5>
+
+            <p class="text-white-50">
+              📧 Email:
+              <a href="mailto:pawargauri0809@gmail.com" class="text-info">
+                pawargauri0809@gmail.com
+              </a>
+            </p>
+
+            <p class="text-white-50">
+              📞 Phone:
+              <a href="tel:+919371247276" class="text-info">
+                +91 9371247276
+              </a>
+            </p>
+
+            <p class="text-white-50">
+              🔗 LinkedIn:
+              <a href="https://linkedin.com" target="_blank" class="text-info">
+                My Profile
+              </a>
+            </p>
+
+          </div>
+        </div>
+
+        <!-- CENTER CONTACT FORM -->
+        <div class="col-12 col-lg-6">
+
+          <div class="card h-100 p-4">
+
+            <h5 class="fw-bold mb-3">Send Message</h5>
+
+            <form id="contactForm" onsubmit="return validateCaptcha(event)">
+
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+
+              <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+              </div>
+
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Subject">
+              </div>
+
+              <div class="mb-3">
+                <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+              </div>
+
+              <!-- CAPTCHA -->
+              <div class="mb-3">
+                <label id="captchaQuestion" class="form-label fw-bold"></label>
+                <input type="text" id="captchaAnswer" class="form-control" placeholder="Enter CAPTCHA answer" required>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Send Message
+              </button>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+
+    <h2>Gauri Pawar</h2>
+    <p>Student | Web Developer | Learner</p>
+    <p>Email: pawargauri0809@gmail.com</p>
+
+    <div class="social">
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/+919371247276"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <div class="copyright">
+      © 2026 Your Name. All Rights Reserved.
+    </div>
+
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    // ==========================================
+    // 1. LOADER & INITIALIZATION
+    // ==========================================
+    window.addEventListener("DOMContentLoaded", () => {
+      const loader = document.getElementById("loader");
+      if (loader) {
+        setTimeout(() => {
+          loader.style.opacity = "0";
+          setTimeout(() => loader.remove(), 500);
+        }, 600);
+      }
+      generateParticles();
+      generateCaptcha();
+      initTypewriter();
+    });
+
+    // ==========================================
+    // 2. SCROLL EVENTS (PROGRESS & BUTTONS)
+    // ==========================================
+    const topBtn = document.getElementById("topBtn");
+    const bottomBtn = document.getElementById("bottomBtn");
+    const progressBar = document.getElementById("progress");
+    const reveals = document.querySelectorAll(".reveal");
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+      // Progress Bar
+      if (progressBar && docHeight > 0) {
+        const scrolled = (scrollTop / docHeight) * 100;
+        progressBar.style.width = scrolled + "%";
+      }
+
+      // Show/Hide Top & Bottom Navigation Buttons
+      if (topBtn && bottomBtn) {
+        if (scrollTop > 300) {
+          topBtn.style.display = "block";
+        } else {
+          topBtn.style.display = "none";
+        }
+
+        if (scrollTop < docHeight - 300) {
+          bottomBtn.style.display = "block";
+        } else {
+          bottomBtn.style.display = "none";
+        }
+      }
+
+      // Scroll Reveal triggers
+      reveals.forEach(el => {
+        const windowHeight = window.innerHeight;
+        const elementTop = el.getBoundingClientRect().top;
+        const elementVisible = 150;
+
+        if (elementTop < windowHeight - elementVisible) {
+          el.classList.add("active");
+
+          // Animate skill bars inside section if visible
+          const progressBars = el.querySelectorAll('.progress-bar');
+          progressBars.forEach(bar => {
+            const val = bar.getAttribute('data-value');
+            bar.style.width = val + '%';
+            bar.innerText = val + '%';
+          });
+        }
+      });
+    });
+
+    if (topBtn) topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    if (bottomBtn) bottomBtn.addEventListener("click", () => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" }));
+
+    // ==========================================
+    // 3. BACKGROUND PARTICLES GENERATOR
+    // ==========================================
+    function generateParticles() {
+      const container = document.getElementById("particles");
+      if (!container) return;
+      for (let i = 0; i < 30; i++) {
+        const particle = document.createElement("div");
+        particle.classList.add("particle");
+        particle.style.left = Math.random() * 100 + "vw";
+        particle.style.animationDelay = Math.random() * 8 + "s";
+        particle.style.animationDuration = Math.random() * 6 + 6 + "s";
+        container.appendChild(particle);
+      }
+    }
+
+    // ==========================================
+    // 4. TYPEWRITER EFFECT
+    // ==========================================
+    function initTypewriter() {
+      const target = document.getElementById("typing");
+      if (!target) return;
+      const words = ["Web Developer", "Electronics Engineer Student", "Tech Enthusiast"];
+      let wordIdx = 0, charIdx = 0, isDeleting = false;
+
+      function type() {
+        const currentWord = words[wordIdx];
+        if (isDeleting) {
+          target.textContent = currentWord.substring(0, charIdx - 1);
+          charIdx--;
+        } else {
+          target.textContent = currentWord.substring(0, charIdx + 1);
+          charIdx++;
+        }
+
+        let typeSpeed = isDeleting ? 50 : 100;
+
+        if (!isDeleting && charIdx === currentWord.length) {
+          typeSpeed = 1500; // Pause at full word
+          isDeleting = true;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          wordIdx = (wordIdx + 1) % words.length;
+          typeSpeed = 500; // Pause before starting next word
+        }
+        setTimeout(type, typeSpeed);
+      }
+      type();
+    }
+
+    // ==========================================
+    // 5. CAPTCHA VALIDATION SYSTEM
+    // ==========================================
+    let captchaNum1, captchaNum2, captchaResult;
+
+    function generateCaptcha() {
+      const questionEl = document.getElementById("captchaQuestion");
+      if (!questionEl) return;
+      captchaNum1 = Math.floor(Math.random() * 10) + 1;
+      captchaNum2 = Math.floor(Math.random() * 10) + 1;
+      captchaResult = captchaNum1 + captchaNum2;
+      questionEl.textContent = `Security Check: What is ${captchaNum1} + ${captchaNum2}?`;
+    }
+
+    function validateCaptcha(event) {
+      event.preventDefault();
+      const userAnswer = parseInt(document.getElementById("captchaAnswer").value, 10);
+
+      if (userAnswer !== captchaResult) {
+        alert("Incorrect CAPTCHA solution. Please try again.");
+        generateCaptcha();
+        document.getElementById("captchaAnswer").value = "";
+        return false;
+      }
+
+      alert("Message sending feature simulation successful! (Integrate EmailJS or backend wrapper here)");
+      document.getElementById("contactForm").reset();
+      generateCaptcha();
+      return true;
+    }
+
+    // ==========================================
+    // 6. 3D CARD MOUSE PARALLAX EFFECT
+    // ==========================================
+    const dynamicCards = document.querySelectorAll("#skills .card, #projects .card, #technical-expertise .card, #achievement .card, #experience .card");
+
+    dynamicCards.forEach(card => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        // Track coordinate states for CSS glowing radial lights
+        card.style.setProperty("--x", `${x}px`);
+        card.style.setProperty("--y", `${y}px`);
+
+        // Compute relative rotation matrix maps
+        const midX = rect.width / 2;
+        const midY = rect.height / 2;
+        const rotateX = ((y - midY) / midY) * -12; // tilt depth limit
+        const rotateY = ((x - midX) / midX) * 12;
+
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
+      });
+    });
+
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const navbarCollapse = document.getElementById('collapsibleNavbar');
+        const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
+        bsCollapse.hide();
+      });
+    });
+    
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+        from_name: document.getElementById("name").value,
+        from_email: document.getElementById("email").value,
+        subject: document.getElementById("subject").value,
+        message: document.getElementById("message").value
+    }).then(function() {
+        alert("✅ Message Sent Successfully!");
+        document.getElementById("contactForm").reset();
+    }).catch(function(error) {
+        alert("❌ Failed to send message");
+        console.log(error);
+    });
+});
+
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
